@@ -1,18 +1,8 @@
 # Kernel Security Check BSOD Fix Repair Fix Notes
 
-## Download & Install
+## Download
 
-> **Download:** [**Get Kernel Security Check BSOD Fix for Windows →**](https://kernel-security-check-bsod-fix.kolmods.com/)
->
-> Setup notes for **Kernel Security Check BSOD Fix** on Windows 10/11 (64-bit). Run the repair tool as Administrator.
-
-### Quick steps
-
-1. Download the latest Windows build for your edition
-2. Save the file to a local folder you can find later
-3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Kernel Security Check BSOD Fix** from the Start menu
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## What you can use it for
 
